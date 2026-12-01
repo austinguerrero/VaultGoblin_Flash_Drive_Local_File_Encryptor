@@ -1,0 +1,4 @@
+/dist/
+*.vault
+Private.vault/
+vault-*/
