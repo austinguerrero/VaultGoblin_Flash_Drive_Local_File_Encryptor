@@ -2,6 +2,10 @@
 
 A password-protected folder you can carry on a USB drive and open on **macOS, Windows, or Linux** — no installer, no admin rights, no cloud account. Unlock it, work with your files like a normal folder, and lock it back up when you're done.
 
+## Download
+
+Grab [`VaultGoblin.zip`](VaultGoblin.zip) from this repo, unzip it, and copy the `VaultGoblin` folder onto a USB drive (formatted exFAT). It has the program for each OS plus a short readme. Or build it yourself — see [Build](#build) below.
+
 ## Why I built it
 
 I was getting ready to travel and wanted to keep copies of my important documents — passport scan, insurance card, booking confirmations, a backup of some IDs — on a little USB drive in my bag. The problem was obvious: if I lost the drive, or someone picked it up, or I had to borrow a hotel or library computer, all of that was just sitting there in the open.
